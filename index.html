@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chik & Sac | حقائب نسائية</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body{
+  margin:0;
+  font-family:'Cairo', sans-serif;
+  background:linear-gradient(135deg,#ffe6f0,#6a2a5f);
+  color:#fff;
+}
+
+/* ===== Top Bar ===== */
+.top-bar{
+  position:fixed;
+  top:0;
+  width:100%;
+  padding:14px 25px;
+  background:linear-gradient(90deg,#6a2a5f,#ffb6c1);
+  box-shadow:0 4px 15px rgba(0,0,0,0.35);
+  z-index:1000;
+}
+
+.logo{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-size:22px;
+  font-weight:700;
+}
+
+.logo i{
+  background:#ff7fa1;
+  padding:10px;
+  border-radius:50%;
+}
+
+/* ===== Slider Full Screen ===== */
+header{margin-top:70px;}
+
+.slider{
+  position:relative;
+  width:100%;
+  height:90vh;
+  overflow:hidden;
+  border-radius:0 0 45px 45px;
+}
+
+.slides img{
+  width:100%;
+  height:90vh;
+  object-fit:cover;
+  position:absolute;
+  top:0;
+  left:0;
+  opacity:0;
+  transition:opacity 1.2s ease-in-out;
+}
+
+.slides img.active{
+  opacity:1;
+}
+
+/* نقاط احترافية */
+.dots{
+  position:absolute;
+  bottom:18px;
+  width:100%;
+  text-align:center;
+}
+
+.dot{
+  width:10px;
+  height:10px;
+  background:#fff;
+  display:inline-block;
+  margin:0 4px;
+  border-radius:50%;
+  opacity:0.4;
+  transition:all 0.3s;
+}
+
+.dot.active{
+  opacity:1;
+  transform:scale(1.3);
+}
+
+/* ===== Sections ===== */
+.section{padding:30px 20px;}
+
+.features{
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  flex-wrap:wrap;
+}
+
+.feature-box{
+  background:rgba(255,255,255,0.18);
+  padding:18px;
+  border-radius:18px;
+  width:160px;
+  text-align:center;
+  box-shadow:0 5px 20px rgba(0,0,0,0.25);
+}
+
+.feature-box i{
+  font-size:28px;
+  color:#ffd1dc;
+}
+
+/* ===== Product ===== */
+.product{
+  background:rgba(255,255,255,0.2);
+  padding:25px;
+  border-radius:25px;
+  text-align:center;
+  margin:20px;
+  box-shadow:0 6px 25px rgba(0,0,0,0.3);
+}
+
+.price{
+  font-size:30px;
+  font-weight:700;
+  color:#ffdde5;
+}
+
+/* ===== Form ===== */
+form{
+  background:rgba(255,255,255,0.22);
+  margin:20px;
+  padding:25px;
+  border-radius:25px;
+  box-shadow:0 8px 30px rgba(0,0,0,0.35);
+}
+
+label{font-weight:700;margin-bottom:6px;display:block;}
+
+input,select,textarea{
+  width:100%;
+  padding:13px;
+  border-radius:12px;
+  border:none;
+  margin-bottom:15px;
+  font-size:15px;
+}
+
+button{
+  width:100%;
+  background:#ff7fa1;
+  border:none;
+  padding:16px;
+  font-size:18px;
+  border-radius:20px;
+  color:#fff;
+  cursor:pointer;
+  transition:transform 0.3s, background 0.3s;
+}
+
+button:hover{
+  background:#e96b8f;
+  transform:scale(1.04);
+}
+
+/* ===== Floating Button ===== */
+.fixed-order{
+  position:fixed;
+  bottom:15px;
+  left:50%;
+  transform:translateX(-50%);
+  background:#ff7fa1;
+  padding:15px 28px;
+  border-radius:30px;
+  text-decoration:none;
+  color:#fff;
+  font-size:18px;
+  font-weight:bold;
+  box-shadow:0 6px 25px rgba(0,0,0,0.4);
+}
+
+/* ===== Footer ===== */
+footer{
+  text-align:center;
+  padding:25px;
+  font-size:16px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="top-bar">
+  <div class="logo">
+    <i class="fas fa-bag-shopping"></i>
+    <span>Chik & Sac</span>
+  </div>
+</div>
+
+<header>
+  <div class="slider">
+    <div class="slides">
+      <img src="slide1.jpg" class="active">
+      <img src="slide2.jpg">
+      <img src="slide3.jpg">
+      <img src="slide4.jpg">
+      <img src="slide5.jpg">
+      <img src="slide6.jpg">
+      <img src="slide7.jpg">
+    </div>
+
+    <div class="dots">
+      <span class="dot active"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div>
+  </div>
+</header>
+
+<section class="section features">
+  <div class="feature-box"><i class="fas fa-gem"></i><br>جودة عالية</div>
+  <div class="feature-box"><i class="fas fa-truck-fast"></i><br>توصيل سريع</div>
+  <div class="feature-box"><i class="fas fa-wallet"></i><br>الدفع عند الاستلام</div>
+</section>
+
+<div class="product">
+  <h2>👜 حقيبة نسائية أنيقة</h2>
+  <div class="price">4500 دج</div>
+</div>
+
+<form id="order">
+  <label>الاسم</label>
+  <input required>
+
+  <label>رقم الهاتف</label>
+  <input required>
+
+  <label>الولاية</label>
+  <select required>
+    <option disabled selected>اختر الولاية</option>
+    <option>الجزائر</option>
+    <option>وهران</option>
+    <option>قسنطينة</option>
+    <option>سطيف</option>
+    <option>عنابة</option>
+    <option>بجاية</option>
+    <option>البليدة</option>
+    <option>تيزي وزو</option>
+    <option>سكيكدة</option>
+    <option>باتنة</option>
+    <!-- باقي الولايات موجودة عندك سابقًا -->
+  </select>
+
+  <label>المدينة</label>
+  <input required>
+
+  <label>ملاحظات</label>
+  <textarea></textarea>
+
+  <button>تأكيد الطلب</button>
+</form>
+
+<footer>
+  <div><i class="fas fa-phone"></i> 0796024565</div>
+  <div><i class="fab fa-facebook"></i> Chik & Sac</div>
+  <div><i class="fab fa-instagram"></i> chik.sac</div>
+</footer>
+
+<a href="#order" class="fixed-order">اطلبي الآن</a>
+
+<script>
+let index = 0;
+const slides = document.querySelectorAll('.slides img');
+const dots = document.querySelectorAll('.dot');
+
+setInterval(()=>{
+  slides[index].classList.remove('active');
+  dots[index].classList.remove('active');
+  index = (index + 1) % slides.length;
+  slides[index].classList.add('active');
+  dots[index].classList.add('active');
+},5000);
+</script>
+
+</body>
+</html>
